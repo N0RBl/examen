@@ -1,0 +1,62 @@
+/* booking.css — дополнительные стили для страницы бронирования */
+.hall-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin: 20px 0 30px;
+}
+
+.hall-card {
+    width: 150px;
+    background: #fffef8;
+    border: 2px solid rgb(54, 42, 27);
+    border-radius: 20px;
+    overflow: hidden;
+    text-align: center;
+    font-family: Oswald;
+    transition: transform 0.2s;
+}
+
+.hall-card:hover {
+    transform: translateY(-4px);
+}
+
+.hall-img {
+    height: 100px;
+    background-size: cover;
+    background-position: center;
+}
+
+.hall-card p {
+    padding: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    color: rgb(54, 42, 27);
+    background: #fff7ed;
+}
+
+.div_input select,
+.div_input input[type="date"] {
+    width: 100%;
+    padding: 10px 14px;
+    border-radius: 30px;
+    border: 2px solid rgb(54, 42, 27);
+    font-family: Oswald;
+    background-color: #fff7ed;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.glav {
+    max-width: 650px;
+}
+
+@media (max-width: 550px) {
+    .hall-card {
+        width: 130px;
+    }
+    .hall-img {
+        height: 80px;
+    }
+}

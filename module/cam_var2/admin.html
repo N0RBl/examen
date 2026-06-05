@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Панель администратора — Банкетам.Нет</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <nav>
+        <img src="./assets/04.png" alt="Логотип">
+        <div></div>
+        <a href="./register.html">Регистрация</a>
+        <a href="./login.html">Вход</a>
+        <a href="./kab.html">Кабинет</a>
+        <a href="./booking.html">Бронь</a>
+        <a href="" class="active">Админ</a>
+    </nav>
+
+    <header>
+        <div class="glav">
+            <h1>Панель администратора</h1>
+
+            <div class="admin-filters">
+                <div class="filter-group">
+                    <p>Фильтр по статусу</p>
+                    <select>
+                        <option>Все статусы</option>
+                        <option>Новая</option>
+                        <option>Банкет назначен</option>
+                        <option>Банкет завершен</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <p>Поиск по залу</p>
+                    <input type="text" placeholder="Название зала">
+                </div>
+            </div>
+
+            <div class="admin-table">
+                <table>
+                    <thead>
+                        <tr><th>ID</th><th>Зал</th><th>Дата</th><th>Статус</th><th>Действие</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>101</td>
+                            <td>Золотой зал</td>
+                            <td>2026-06-15</td>
+                            <td><select><option selected>Новая</option><option>Банкет назначен</option><option>Банкет завершен</option></select></td>
+                            <td><button class="update-btn">Обновить</button></td>
+                        </tr>
+                        <tr>
+                            <td>102</td>
+                            <td>Летняя веранда</td>
+                            <td>2026-05-20</td>
+                            <td><select><option>Новая</option><option selected>Банкет назначен</option><option>Банкет завершен</option></select></td>
+                            <td><button class="update-btn">Обновить</button></td>
+                        </tr>
+                        <tr>
+                            <td>103</td>
+                            <td>Закрытая веранда</td>
+                            <td>2026-04-10</td>
+                            <td><select><option>Новая</option><option>Банкет назначен</option><option selected>Банкет завершен</option></select></td>
+                            <td><button class="update-btn">Обновить</button></td>
+                        </tr>
+                        <tr>
+                            <td>104</td>
+                            <td>Ресторан Престиж</td>
+                            <td>2026-07-01</td>
+                            <td><select><option selected>Новая</option><option>Банкет назначен</option><option>Банкет завершен</option></select></td>
+                            <td><button class="update-btn">Обновить</button></td>
+                        </tr>
+                        <tr>
+                            <td>105</td>
+                            <td>Золотой зал</td>
+                            <td>2026-08-05</td>
+                            <td><select><option selected>Новая</option><option>Банкет назначен</option><option>Банкет завершен</option></select></td>
+                            <td><button class="update-btn">Обновить</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="pagination">
+                <a href="#" class="page-link">← Назад</a>
+                <span class="page-info">Страница 1 из 2</span>
+                <a href="#" class="page-link">Вперед →</a>
+            </div>
+            <div class="div_input_button" style="margin-top: 15px;">
+                <p>* Для изменения статуса заявки выберите новое значение в списке и нажмите «Обновить»</p>
+            </div>
+        </div>
+    </header>
+
+    <footer>
+        <p>Банкетам.Нет — выберите идеальное место для торжества | демо-дизайн, 2026</p>
+    </footer>
+</body>
+</html>

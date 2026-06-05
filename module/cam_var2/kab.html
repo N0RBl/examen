@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет — Банкетам.Нет</title>
+    <link rel="stylesheet" href="kab.css">
+</head>
+<body>
+    <nav>
+        <img src="./assets/04.png" alt="Логотип">
+        <div></div>
+        <a href="./register.html">Регистрация</a>
+        <a href="./login.html">Вход</a>
+        <a href="./kab.html" class="active">Кабинет</a>
+        <a href="./booking.html">Бронь</a>
+        <a href="./admin.html">Админ</a>
+    </nav>
+
+    <header>
+        <div class="glav">
+            <h1>Личный кабинет</h1>
+
+            <div class="user-info">
+                <h2>Мои данные</h2>
+                <div class="info-row">
+                    <span class="info-label">ФИО:</span>
+                    <span class="info-value">Петр Петров (демо-пользователь)</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Почта:</span>
+                    <span class="info-value">petr@banquet.demo</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Телефон:</span>
+                    <span class="info-value">+7 912 345 67 89</span>
+                </div>
+            </div>
+
+            <div class="history">
+                <h2>История моих заявок</h2>
+                <div class="booking-list">
+                    <div class="booking-card">
+                        <div class="booking-title">Золотой зал</div>
+                        <div class="booking-detail">15 июня 2026</div>
+                        <div class="booking-detail">Оплата: карта</div>
+                        <div class="status-badge status-new">Новая</div>
+                    </div>
+                    <div class="booking-card">
+                        <div class="booking-title">Летняя веранда</div>
+                        <div class="booking-detail">20 мая 2026</div>
+                        <div class="booking-detail">Оплата: наличные</div>
+                        <div class="status-badge status-assigned">Банкет назначен</div>
+                    </div>
+                    <div class="booking-card">
+                        <div class="booking-title">Закрытая веранда</div>
+                        <div class="booking-detail">10 апреля 2026</div>
+                        <div class="booking-detail">Оплата: карта</div>
+                        <div class="status-badge status-completed">Банкет завершен</div>
+                        <div class="review-text">Отзыв: "Великолепный банкет, обслуживание на высоте!"</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="feedback-section">
+                <h2>Оставить отзыв о завершённом банкете</h2>
+                <div class="feedback-form">
+                    <div class="form-group">
+                        <label for="completedBooking">Выберите заявку:</label>
+                        <select id="completedBooking">
+                            <option value="">-- Заявки со статусом "Банкет завершен" --</option>
+                            <option value="103">Закрытая веранда (10.04.2026) — отзыв уже есть</option>
+                            <option value="104" disabled>Нет доступных завершённых без отзыва</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="reviewMessage">Ваш отзыв:</label>
+                        <textarea id="reviewMessage" rows="3" placeholder="Поделитесь впечатлениями..."></textarea>
+                    </div>
+                    <button type="button" class="submit-btn">Отправить отзыв</button>
+                    <p class="note">* Отзыв можно оставить только после того, как администратор изменит статус заявки на «Банкет завершен».</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <footer>
+        <p>Банкетам.Нет — выберите идеальное место для торжества | демо-дизайн, 2026</p>
+    </footer>
+</body>
+</html>

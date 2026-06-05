@@ -1,0 +1,312 @@
+@font-face {
+    font-family: Oswald;
+    src: url(./fonts/Oswald/Oswald/static/Oswald-Regular.ttf);
+}
+@font-face {
+    font-family: OswaldM;
+    src: url(./fonts/Oswald/Oswald/static/Oswald-Medium.ttf);
+}
+@font-face {
+    font-family: OswaldL;
+    src: url(./fonts/Oswald/Oswald/static/Oswald-Light.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    width: 100%;
+    height: 70px;
+    background-color: #fff7ed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    border-bottom: 2px solid rgb(54, 42, 27);
+}
+
+nav img {
+    width: 120px;
+    height: 70px;
+}
+
+nav div {
+    width: 300px;
+}
+
+nav a {
+    text-decoration: none;
+    margin-right: 10px;
+    color: rgb(29, 23, 16);
+    font-family: Oswald;
+    padding: 8px 14px;
+    transition: 0.2s;
+    border-radius: 50px;
+}
+
+nav a:hover {
+    padding: 8px 14px;
+    background: rgb(54, 42, 27);
+    color: #fff7ed;
+    border-radius: 50px;
+}
+
+.active {
+    padding: 8px 14px;
+    background: rgb(54, 42, 27);
+    color: #fff7ed;
+    border-radius: 50px;
+}
+
+header {
+    width: 100%;
+    min-height: calc(100vh - 140px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.glav {
+    max-width: 800px;
+    width: 100%;
+    background-color: #fff7ed;
+    border: 2px solid rgb(54, 42, 27);
+    border-radius: 25px;
+    padding: 30px 35px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+h1 {
+    font-size: 36px;
+    color: rgb(29, 23, 16);
+    font-family: OswaldL;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-family: OswaldM;
+    font-size: 22px;
+    color: rgb(54, 42, 27);
+    margin-bottom: 15px;
+    border-left: 4px solid rgb(54, 42, 27);
+    padding-left: 12px;
+}
+
+.user-info {
+    background: #fffef8;
+    border: 1px solid rgb(54, 42, 27);
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.info-row {
+    display: flex;
+    padding: 8px 0;
+    font-family: Oswald;
+    font-size: 18px;
+    border-bottom: 1px dashed #e0d5c5;
+}
+
+.info-row:last-child {
+    border-bottom: none;
+}
+
+.info-label {
+    width: 100px;
+    font-weight: 600;
+    color: rgb(54, 42, 27);
+}
+
+.info-value {
+    flex: 1;
+    color: #3a2c1f;
+}
+
+.history {
+    width: 100%;
+}
+
+.booking-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.booking-card {
+    background: #fffef8;
+    border: 1px solid rgb(54, 42, 27);
+    border-radius: 18px;
+    padding: 16px 20px;
+    font-family: Oswald;
+    transition: 0.2s;
+}
+
+.booking-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(54, 42, 27, 0.1);
+}
+
+.booking-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: rgb(54, 42, 27);
+    margin-bottom: 8px;
+}
+
+.booking-detail {
+    font-size: 16px;
+    color: #5a4a36;
+    margin-bottom: 5px;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 4px 14px;
+    border-radius: 40px;
+    font-size: 13px;
+    font-weight: 500;
+    margin-top: 10px;
+    background-color: #eee5d9;
+    color: #3a2c1f;
+}
+
+.status-new {
+    background-color: #fae6cf;
+    color: #b45f1b;
+}
+
+.status-assigned {
+    background-color: #d9e6d4;
+    color: #2e6b2f;
+}
+
+.status-completed {
+    background-color: #e2d5c0;
+    color: #6b4c2c;
+}
+
+.review-text {
+    margin-top: 12px;
+    font-size: 14px;
+    font-style: italic;
+    color: #6b4c2c;
+    background: #faf3e8;
+    padding: 8px 12px;
+    border-radius: 40px;
+}
+
+.feedback-section {
+    background: #fffef8;
+    border: 1px solid rgb(54, 42, 27);
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.feedback-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-group label {
+    font-family: Oswald;
+    font-size: 16px;
+    color: rgb(54, 42, 27);
+    font-weight: 500;
+}
+
+select, textarea {
+    background-color: #fffdf9;
+    border: 1px solid rgb(54, 42, 27);
+    border-radius: 30px;
+    padding: 10px 16px;
+    font-family: Oswald;
+    font-size: 15px;
+    color: #2c241c;
+    resize: vertical;
+}
+
+select:focus, textarea:focus {
+    outline: none;
+    border-color: #a07d56;
+    box-shadow: 0 0 0 2px rgba(84, 63, 45, 0.2);
+}
+
+.submit-btn {
+    background-color: rgb(54, 42, 27);
+    color: #fff7ed;
+    font-family: Oswald;
+    font-size: 18px;
+    font-weight: 500;
+    border: none;
+    border-radius: 60px;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: 0.2s;
+    width: 100%;
+}
+
+.submit-btn:hover {
+    background-color: #7c5d3f;
+    transform: scale(0.98);
+}
+
+.note {
+    font-size: 12px;
+    font-family: Oswald;
+    color: #9b8268;
+    text-align: center;
+    margin-top: 5px;
+}
+
+footer {
+    width: 100%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff7ed;
+    border-top: 2px solid rgb(54, 42, 27);
+}
+
+footer p {
+    color: rgb(54, 42, 27);
+    font-family: Oswald;
+    font-size: 16px;
+}
+
+@media (max-width: 650px) {
+    .glav {
+        padding: 20px;
+    }
+    .info-row {
+        flex-direction: column;
+        gap: 4px;
+    }
+    .info-label {
+        width: auto;
+    }
+    h1 {
+        font-size: 28px;
+    }
+    nav a {
+        padding: 4px 10px;
+        font-size: 14px;
+    }
+    nav div {
+        width: 100px;
+    }
+}
